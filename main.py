@@ -1,4 +1,7 @@
-"""One-sentence excuse, spoken by the bus itself."""
+"""One-sentence excuse, spoken by the bus itself.
+
+Prints the sentence and writes it to entry.txt in the grader output dir.
+"""
 
 import os
 from pathlib import Path
